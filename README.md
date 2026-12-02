@@ -1,123 +1,97 @@
 # Data Analytics Internship Portfolio
 
-### ApexPlanet Data Analytics Internship | Projects • Skills • Insights • Learning Journey
+**ApexPlanet Data Analytics Internship Portfolio – Projects, Skills, Insights & Learning Journey**
 
-Welcome to my **Data Analytics Internship Portfolio**, documenting my complete project journey with **ApexPlanet Software Pvt. Ltd.**
+Welcome to my **ApexPlanet Data Analytics Internship Portfolio**.
 
-This portfolio brings together the work completed across **four progressive tasks**, covering data cleaning, exploratory analysis, business intelligence, interactive dashboarding, customer segmentation, statistical validation, and data storytelling.
+This repository brings together my end-to-end work completed during the internship, covering **data cleaning, exploratory data analysis, business intelligence, deep-dive analytics, interactive dashboarding, statistical validation, and data storytelling**.
 
-The overall journey demonstrates how raw business data can be transformed into **meaningful insights, visualizations, statistical evidence, and actionable business recommendations**.
-
----
-
-## About Me
-
-I am an aspiring **Data Analyst** with an interest in transforming data into meaningful business insights and supporting data-driven decision-making.
-
-Through this internship, I developed practical experience in:
-
-- Data Cleaning & Data Wrangling
-- Exploratory Data Analysis
-- Business Intelligence
-- SQL-Based Analysis
-- KPI Analysis
-- Customer Segmentation
-- Power BI Dashboard Development
-- Data Visualization
-- Statistical Hypothesis Testing
-- Data Storytelling
-- Business Insight Generation
-- GitHub Project Documentation
+The portfolio demonstrates how raw business data can be transformed into meaningful insights and actionable business recommendations.
 
 ---
 
-# Internship Project Journey
+## Internship Overview
 
-## 🔹 Task 1 — Data Immersion & Wrangling
+**Role:** Data Analytics Intern  
+**Organization:** ApexPlanet Software Pvt. Ltd.  
+**Internship Focus:** Data Analytics, Business Intelligence, Data Visualization & Statistical Analysis
 
-**Focus:** Data Understanding, Cleaning & Preparation
+During the internship, I worked through a progressive analytics journey:
 
-In Task 1, I worked on understanding the sales dataset, identifying data-quality issues, performing data cleaning and preparing the dataset for further analysis.
+**Data Preparation → EDA → Business Intelligence → Deep-Dive Analysis → Dashboarding → Statistical Validation → Data Storytelling**
 
-### Key Work
+---
 
-- Dataset exploration
-- Data quality assessment
-- Missing-value identification
-- Duplicate investigation
-- Data cleaning
-- Data type standardization
-- Data dictionary preparation
-- Cleaned dataset creation
-- Documentation of the data preparation process
+## Projects
 
-### Key Outcome
+### 🔹 Task 1 – Data Immersion & Wrangling
 
-Created a clean and structured dataset that could be reliably used for exploratory analysis and business intelligence.
+**Focus:** Data cleaning, preprocessing and analytical readiness.
 
-🔗 **View Task 1 Repository:**  
+Key work included:
+
+- Understanding the sales dataset structure
+- Identifying missing values and data-quality issues
+- Handling missing Age and City values
+- Investigating repeated Order IDs
+- Checking duplicate records
+- Standardizing date and data formats
+- Performing data transformation using Python and Pandas
+- Creating a clean, analysis-ready dataset
+- Documenting the data dictionary and cleaning process
+
+**Repository:**  
 https://github.com/GayatriKanodia18/ApexPlanet-Task-1-Data-Immersion-Wrangling
 
 ---
 
-## 🔹 Task 2 — Exploratory Data Analysis & Business Intelligence
+### 🔹 Task 2 – Exploratory Data Analysis & Business Intelligence
 
-**Focus:** EDA, Descriptive Analysis, SQL & Business Insights
+**Focus:** Exploring sales patterns and generating business insights.
 
-Task 2 focused on understanding sales patterns through exploratory data analysis and business intelligence techniques.
-
-### Key Work
+Key work included:
 
 - Exploratory Data Analysis
 - Descriptive statistics
-- Sales analysis by category
-- Sales analysis by product
-- Sales analysis by city
-- Gender-based analysis
-- Monthly sales analysis
-- Customer-level analysis
-- SQL business queries
-- Excel-based analysis
+- SQL-based business analysis
+- Category and product analysis
+- Customer and city-level analysis
+- Gender and age-group analysis
+- Monthly sales trend analysis
+- Excel-based analysis and dashboard mock-up
 - Power BI visualizations
 - Business insight generation
 
-### Key Findings
+**Key findings included:**
 
 - Total Sales: approximately **₹139.40M**
 - Total Quantity Sold: **5,435**
-- Electronics was the leading category by sales.
-- March 2025 recorded the highest monthly sales.
-- Patna recorded the highest city-level sales.
+- Electronics was the highest-sales category
+- March 2025 was the highest-sales month
+- Patna recorded the highest city-level sales
 
-### Key Outcome
-
-Converted raw sales transactions into structured business insights using **Excel, SQL, Python and Power BI**.
-
-🔗 **View Task 2 Repository:**  
+**Repository:**  
 https://github.com/GayatriKanodia18/ApexPlanet-Task-2-EDA-Business-Intelligence
 
 ---
 
-## 🔹 Task 3 — Deep-Dive Analysis & Interactive Dashboarding
+### 🔹 Task 3 – Deep-Dive Analysis & Interactive Dashboarding
 
-**Focus:** KPI Analysis, Customer Segmentation & Power BI
+**Focus:** KPI analysis, customer segmentation and interactive Power BI dashboard development.
 
-Task 3 extended the analysis into deeper business intelligence and interactive dashboarding.
+Key work included:
 
-### Key Work
-
-- Defined and analyzed business KPIs
-- Created KPI measures using DAX
-- Customer segmentation based on sales value
+- Defining business KPIs
+- Developing DAX measures
+- Customer segmentation
 - High Value, Medium Value and Standard Value customer analysis
-- Sales trend analysis
-- Category and product analysis
+- Category and product performance analysis
 - City, gender and age-group analysis
+- Monthly sales trend analysis
 - Interactive Power BI dashboard development
-- Business recommendations
-- Project documentation
+- Business recommendations based on customer and sales insights
 
-### Key KPIs
+**Key KPIs:**
 
 | KPI | Value |
 |---|---:|
@@ -127,273 +101,214 @@ Task 3 extended the analysis into deeper business intelligence and interactive d
 | Total Customers | 947 |
 | Total Quantity Sold | 5,435 |
 
-### Customer Segmentation
+**Customer Segments:**
 
-| Segment | Customers | Sales |
-|---|---:|---:|
-| High Value | 9 | ₹54.28M |
-| Medium Value | 167 | ₹57.49M |
-| Standard Value | 771 | ₹76.48M |
+- High Value: **9 customers**
+- Medium Value: **167 customers**
+- Standard Value: **771 customers**
 
-### Key Outcome
-
-Developed an interactive **Power BI Sales Performance & Customer Segmentation Dashboard** to support business decision-making.
-
-🔗 **View Task 3 Repository:**  
+**Repository:**  
 https://github.com/GayatriKanodia18/ApexPlanet-Task-3-Deep-Dive-Analysis-Interactive-Dashboard
 
 ---
 
-## 🔹 Task 4 — Data Storytelling & Statistical Validation
+### 🔹 Task 4 – Data Storytelling & Statistical Validation
 
-**Focus:** Business Storytelling, Hypothesis Testing & Statistical Validation
+**Focus:** Converting analytical findings into a stakeholder-ready business story and validating a key finding statistically.
 
-Task 4 brought the analysis from the previous tasks together into a stakeholder-focused business story.
+Key work included:
 
-### Key Work
+- Developing a cohesive data story
+- Creating the final presentation
+- Connecting findings from Tasks 1–3
+- Formulating a testable business hypothesis
+- Performing Chi-Square Goodness-of-Fit testing
+- Interpreting statistical significance
+- Using p-value and critical-value based decision making
+- Translating statistical results into business implications
+- Developing actionable recommendations
 
-- Crafted a business-focused data story
-- Developed a professional stakeholder presentation
-- Formulated a testable business hypothesis
-- Performed a Chi-Square Goodness-of-Fit Test
-- Compared observed and expected category transactions
-- Interpreted statistical results
-- Used p-value for statistical validation
-- Developed actionable business recommendations
-- Created a final presentation and hypothesis-testing summary
+**Hypothesis:**
 
-### Statistical Validation
+> Sales transactions are equally distributed across the five product categories.
 
-**Business Question:**
+**Statistical result:**
 
-Are sales transactions equally distributed across the five product categories?
+- Test: **Chi-Square Goodness-of-Fit**
+- Significance level: **α = 0.05**
+- Chi-Square statistic: **χ² = 150.13**
+- Degrees of freedom: **4**
+- Critical value: **9.49**
+- p-value: **< 0.001**
+- Decision: **Reject H₀**
 
-**Test:** Chi-Square Goodness-of-Fit
+The result indicates that category transaction volumes differ significantly from an equal-distribution assumption.
 
-**Significance Level:** α = 0.05
-
-**Chi-Square Statistic:** 150.13
-
-**Degrees of Freedom:** 4
-
-**Critical Value:** approximately 9.49
-
-**p-value:** < 0.001
-
-### Statistical Conclusion
-
-The null hypothesis was rejected because the result was statistically significant.
-
-The analysis provides evidence that sales transaction volumes across the five categories are significantly different from an equal distribution.
-
-### Key Outcome
-
-Converted analytical findings into a clear stakeholder narrative and strengthened the business conclusions using statistical validation.
-
-🔗 **View Task 4 Repository:**  
+**Repository:**  
 https://github.com/GayatriKanodia18/ApexPlanet-Task-4-Data-Storytelling-Statistical-Validation
 
 ---
 
-# Complete Data Analytics Journey
+## Final Portfolio Presentation
 
-The four tasks demonstrate a progressive analytics workflow:
+The refined presentation consolidates the complete internship journey from **Task 1 to Task 4**.
 
-```text
-Raw Data
-   ↓
-Data Cleaning & Wrangling
-   ↓
-Exploratory Data Analysis
-   ↓
-Business Intelligence & SQL
-   ↓
-KPI Analysis
-   ↓
-Customer Segmentation
-   ↓
-Interactive Power BI Dashboard
-   ↓
-Statistical Validation
-   ↓
-Data Storytelling
-   ↓
-Business Recommendations
-```
+It presents:
 
-This progression helped me understand how data analytics moves from **data preparation to business decision-making**.
+- Data preparation
+- Exploratory analysis
+- Business intelligence
+- KPI analysis
+- Customer segmentation
+- Interactive dashboarding
+- Statistical validation
+- Business recommendations
+- Professional reflection
+
+**Final Presentation:**  
+`Final-Presentation/ApexPlanet_Internship_Final_Refined_Portfolio_Presentation.pptx`
+
+**PDF Version:**  
+`Final-Presentation/ApexPlanet_Internship_Final_Refined_Portfolio_Presentation.pdf`
 
 ---
 
-# Technical Skills Demonstrated
+## Technical Skills Demonstrated
 
 ### Data Analytics
-
 - Data Cleaning
 - Data Wrangling
 - Exploratory Data Analysis
 - Descriptive Statistics
-- Data Analysis
-- Data Interpretation
+- Business Analysis
+- Data Transformation
 
-### Business Intelligence
-
-- KPI Analysis
-- Customer Segmentation
-- Business Reporting
-- Business Insight Generation
-- Decision Support
-
-### Data Visualization
-
+### Business Intelligence & Visualization
 - Power BI
-- Interactive Dashboards
-- Excel Charts
-- Data Storytelling
-- Presentation Design
+- DAX
+- KPI Development
+- Dashboarding
+- Data Visualization
+- Business Intelligence
+
+### Programming & Databases
+- Python
+- Pandas
+- SQL
+- MySQL
 
 ### Statistical Analysis
-
-- Hypothesis Formulation
-- Chi-Square Goodness-of-Fit Testing
-- Observed vs Expected Analysis
+- Hypothesis Testing
+- Chi-Square Goodness-of-Fit
 - p-value Interpretation
-- Statistical Decision-Making
+- Statistical Decision Making
 
-### Programming & Querying
-
-- Python
-- Pandas
-- SQL
-- DAX
-
-### Tools
-
+### Productivity & Collaboration
 - Microsoft Excel
-- Power BI
-- SQL
-- Python
-- Pandas
-- GitHub
+- Pivot Tables
 - PowerPoint
+- GitHub
+- Documentation
+
+### Data Storytelling
+- Stakeholder Presentation
+- Insight Generation
+- Business Recommendations
+- Analytical Communication
 
 ---
 
-# Key Project Insights
+## End-to-End Analytics Workflow
 
-Across the internship projects, the analysis identified several important business insights:
-
-### Overall Sales
-
-The dataset generated approximately **₹139.40M in total sales**.
-
-### Category Performance
-
-**Electronics** was the leading category by sales and transaction activity.
-
-### Geographic Performance
-
-**Patna** recorded the highest city-level sales at approximately **₹19.29M**.
-
-### Monthly Performance
-
-**March 2025** recorded the highest monthly sales at approximately **₹13.06M**.
-
-### Customer Value
-
-Customer segmentation identified distinct High Value, Medium Value and Standard Value customer groups.
-
-### Statistical Validation
-
-The Chi-Square test produced **χ² = 150.13 with p < 0.001**, providing statistical evidence that category transaction volumes were not equally distributed.
+```text
+Raw Business Data
+        ↓
+Data Cleaning & Wrangling
+        ↓
+Exploratory Data Analysis
+        ↓
+SQL & Business Intelligence
+        ↓
+KPI Development
+        ↓
+Customer Segmentation
+        ↓
+Interactive Dashboard
+        ↓
+Statistical Validation
+        ↓
+Data Storytelling
+        ↓
+Business Recommendations
+```
 
 ---
 
-# Key Learning Outcomes
+## Key Learning Outcomes
 
-This internship helped me strengthen my ability to:
+Through the internship, I strengthened my ability to:
 
-- Approach a business problem using data
-- Clean and validate real-world datasets
-- Identify patterns and trends through EDA
-- Write SQL queries for business analysis
-- Build and interpret Power BI dashboards
-- Create meaningful KPIs
+- Work with real-world business datasets
+- Identify and resolve data-quality issues
+- Use Python and Pandas for data preparation
+- Perform EDA and descriptive analysis
+- Write SQL queries for business questions
+- Build Power BI dashboards and DAX measures
 - Segment customers based on business value
-- Apply statistical hypothesis testing
-- Interpret statistical results responsibly
-- Communicate insights through data storytelling
-- Translate analytical findings into business recommendations
-- Document projects professionally using GitHub
+- Apply statistical testing to validate findings
+- Convert analytical results into business recommendations
+- Communicate insights through stakeholder-focused storytelling
+- Organize and present analytical projects professionally using GitHub
 
 ---
 
-# Business Thinking Developed
+## Business Impact Perspective
 
-A major learning from this internship was understanding that data analysis is not only about calculating numbers.
+The projects were designed not only to analyze data but also to connect analytical findings with business decisions.
 
-The complete process is:
+The analysis highlights opportunities around:
 
-**Ask the right question → Analyze the data → Validate the finding → Communicate the insight → Recommend an action.**
-
-This helped me move from simply reporting **what happened** toward understanding **why the insight matters to the business and what could be done next**.
-
----
-
-# Internship Highlights
-
-Throughout the internship, I worked on:
-
-- End-to-end sales data analysis
-- Data cleaning and validation
-- SQL-based business analysis
-- Excel-based analytics
-- Power BI dashboard development
-- Customer segmentation
-- KPI development
-- Statistical hypothesis testing
-- Business storytelling
-- Professional project documentation
-- GitHub portfolio development
+- Customer retention
+- Medium-value customer growth
+- Customer engagement
+- Category performance
+- Product performance
+- Geographic performance
+- Sales planning
+- Evidence-based decision making
 
 ---
 
-# Project Repositories
+## Tools & Technologies
 
-| Task | Project | Repository |
-|---|---|---|
-| Task 1 | Data Immersion & Wrangling | [View Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-1-Data-Immersion-Wrangling) |
-| Task 2 | EDA & Business Intelligence | [View Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-2-EDA-Business-Intelligence) |
-| Task 3 | Deep-Dive Analysis & Interactive Dashboarding | [View Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-3-Deep-Dive-Analysis-Interactive-Dashboard) |
-| Task 4 | Data Storytelling & Statistical Validation | [View Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-4-Data-Storytelling-Statistical-Validation) |
+**Excel | Power BI | DAX | SQL | Python | Pandas | MySQL | GitHub | Data Visualization | Statistical Analysis**
 
 ---
 
-# Internship Portfolio Summary
+## 🔗 Project Repositories
 
-This portfolio represents my progression through an end-to-end data analytics workflow:
-
-**Data → Analysis → Visualization → Validation → Storytelling → Decision**
-
-The ApexPlanet internship provided practical exposure to transforming raw transaction data into meaningful business insights and communicating those insights in a professional, stakeholder-oriented manner.
-
----
-
-# Acknowledgement
-
-I am grateful to **ApexPlanet Software Pvt. Ltd.** for providing the opportunity to work on practical data analytics projects and strengthen my technical and analytical skills through an internship-based learning environment.
+| Project | Repository |
+|---|---|
+| Task 1 – Data Immersion & Wrangling | [GitHub Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-1-Data-Immersion-Wrangling) |
+| Task 2 – EDA & Business Intelligence | [GitHub Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-2-EDA-Business-Intelligence) |
+| Task 3 – Deep-Dive Analysis & Dashboarding | [GitHub Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-3-Deep-Dive-Analysis-Interactive-Dashboard) |
+| Task 4 – Data Storytelling & Statistical Validation | [GitHub Repository](https://github.com/GayatriKanodia18/ApexPlanet-Task-4-Data-Storytelling-Statistical-Validation) |
+| Final Master Portfolio | [GitHub Repository](https://github.com/GayatriKanodia18/Data-Analytics-Internship-Portfolio) |
 
 ---
 
-## 🔗 Portfolio
+## Acknowledgement
 
-**Master Portfolio Repository:**  
-https://github.com/GayatriKanodia18/Data-Analytics-Internship-Portfolio
+I am grateful to **ApexPlanet Software Pvt. Ltd.** for providing the opportunity to work on practical data analytics projects and strengthen my technical and analytical skills through an internship-based learning experience.
 
 ---
 
-### Thank You for Visiting
+## Conclusion
 
-Thank you for taking the time to explore my Data Analytics Internship Portfolio.
+This portfolio represents my progression from **working with raw data to developing validated, business-focused insights**.
 
-I am continuously learning and building my skills in **Data Analytics, Business Intelligence, Data Visualization and Data-Driven Decision Making**.
+The internship strengthened both my technical capabilities and my ability to communicate analytical findings in a way that supports business decision-making.
+
+**Data → Insight → Validation → Action**
+
+---
